@@ -1,41 +1,22 @@
-# Validation, dependencies and boundaries
+# What Meridian needs, and what it does not claim
 
-## Evidence baseline
-This documentation describes the 3.0.00 source state and uses the checked-in screen inventory, Core Android documentation, typed port topology, model-free retrieval notes, Model Intelligence notes, tests and release scripts. A UI control is not proof that every Android vendor exposes its underlying operation.
+## What it needs
 
-## Environment requirements
-| Area | Requirement |
+| Feature | Needs |
 |---|---|
-| Android | Android 11 / API 30 is the documented minimum |
-| Core elevation | User-enabled Wireless debugging and pairing; shell-user, not root |
-| Termux | Termux, external-app permission and relevant packages |
-| Termux:API | Required for selected device functions |
-| Device tuning | Vendor/firmware support and Android permissions |
-| Local inference | GGUF model and working llama.cpp/llama-server |
-| Vulkan | Compatible GPU driver/backend |
-| Online inference | User API key, enabled online mode and network |
-| Files | Android storage grants and Termux path permissions |
-| Scheduler | Android background-execution and battery policies |
-| Core opening apps | Core's helper running (Wireless debugging); otherwise the apps open each other or a notice asks for a tap |
-| Job adapters | Trained adapter files loaded on Chat's llama-server |
+| The apps | Android 11 or newer |
+| System settings without root | Wireless debugging, paired once with Core |
+| Termux features | Termux (from F-Droid or GitHub), and Termux:API for some phone features |
+| Local AI | A GGUF model on the phone; Core sets up llama.cpp in Termux |
+| GPU models | A Vulkan-capable GPU driver |
+| Online models | Your own provider key, switched on by you |
 | Hard offline | Android's VPN slot |
 
-## Security and trust boundaries
-- ADB elevation is not root and does not bypass Android's user-facing debugging controls.
-- The helper is loopback-bound and token-authenticated; this is not a claim that the device is invulnerable.
-- API keys and private APK signing key must never be committed to source or public docs.
-- Public issues are visible; do not include secrets, tokens, private logs or personal data.
-- Sandbox is a controlled command/test workflow, not a hostile-code jail. Do not run untrusted code expecting filesystem or network isolation.
-- Model output is untrusted input. Confidence and explanation are not test evidence.
-- Generated repairs are candidates until Core's evidence/promotion policy accepts them.
-- Local model calibration is advisory, not the Core knowledge base.
-- A writer never labels its own knowledge above SOURCE; only evidence (a passing run or check) makes it VERIFIED, and trust is scoped to the phone and Android version it was earned on.
-- Core closes only apps it opened itself, never one the owner is using.
+## Honest limits
 
-## Model-free vs model-assisted
-Model-free means deterministic Core card indexing, retrieval and ranking do not need an LLM or embedding model resident in RAM. It does not mean every generative task can be completed without a model.
-
-Model-assisted means an optional model can draft, analyze or propose candidates. Fixer/Helper/Judge remain separate. Actual validation depends on tests and Sandbox evidence.
-
-## Benchmark interpretation
-Numbers in BENCHMARKS.md apply to the recorded device, model, backend, flags, thermal state and test lengths. They must not be generalized to all Android devices or all llama.cpp versions.
+- The helper is not root. Some phone makers lock settings even for it; the apps say when a setting is locked.
+- A control on screen is not a promise that every phone allows it.
+- The Sandbox is a place to test code, not a jail for hostile code.
+- A model's answer is a suggestion until a real run or check proves it.
+- Benchmark numbers belong to the phone, model and settings they were measured with.
+- Public issues are visible to everyone: never post keys, tokens or private logs.
