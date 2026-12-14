@@ -40,7 +40,8 @@ What each app gives you, in short. A control can depend on what your phone allow
 - **The Fixer:** paste an error, a command or code; it finds the cause with evidence, offers a fix you approve, and checks that it worked.
 - **Code on request:** a program from a sentence, with its specification and tests first, proven in the Sandbox; projects of several programs, written and run together.
 - **Labs:** tests for the phone itself (kernel, SELinux, HALs, services, crashes), your own Android material checked, and Android parts built the Fixer's way.
-- **Android Lab, Repro Lab and the Recipe Compiler:** problems as packages that run again, and "it worked once" turned into a recipe that is safe to run again.
+- **The Fixer's Reproduce and Recipes tabs:** problems as packages that run again, made smaller and their fix proven, and "it worked once" turned into a recipe that is safe to run again.
+- **Android VM lab:** checks whether the phone can run a virtual machine through Android's own Virtualization Framework, gets its two permissions through Core, downloads a small Linux checked by SHA-256 and boots it with its console in Labs. No root.
 - **Termux console, files, plans and build recipes** for Python, Node, Rust, Go, C/C++, Java, Ruby, PHP, Lua and shell.
 
 ## Meridian Gaming · the phone, tuned

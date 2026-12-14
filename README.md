@@ -4,7 +4,7 @@
 ### Five Android apps. One mind. Built from a phone.
 **An offline-first, model-agnostic Android environment for local AI, Termux engineering, device operations and shared knowledge that learns from its own verified work.**
 
-[![Android 11+](https://img.shields.io/badge/Android-11%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/) [![Termux](https://img.shields.io/badge/Termux-native-111111?style=for-the-badge&logo=gnubash&logoColor=white)](https://termux.dev/) [![Local AI](https://img.shields.io/badge/AI-local_first-6046D8?style=for-the-badge)](https://github.com/kukirin-ui/meridian-releases) [![Current](https://img.shields.io/badge/release-3.0.39-blue?style=for-the-badge)](https://github.com/kukirin-ui/meridian-releases/releases/latest)
+[![Android 11+](https://img.shields.io/badge/Android-11%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/) [![Termux](https://img.shields.io/badge/Termux-native-111111?style=for-the-badge&logo=gnubash&logoColor=white)](https://termux.dev/) [![Local AI](https://img.shields.io/badge/AI-local_first-6046D8?style=for-the-badge)](https://github.com/kukirin-ui/meridian-releases) [![Current](https://img.shields.io/badge/release-4.0.0-blue?style=for-the-badge)](https://github.com/kukirin-ui/meridian-releases/releases/latest)
 
 [Get the apps](https://github.com/kukirin-ui/meridian-releases) · [Website](https://kukirin-ui.github.io/meridian-site/) · [How it fits together](docs/ARCHITECTURE.md) · [Complete feature catalog](docs/FEATURE-CATALOG.md) · [Benchmarks](docs/BENCHMARKS.md) · [Install](docs/INSTALL-AND-RELEASE.md)
 </div>
@@ -43,16 +43,17 @@ Five Android apps that turn a phone into an AI workstation, and that I build and
 | **Meridian Core** | The hub: one memory and library for all five apps, Health with one-tap repairs, Aurora (the family's voice), and a helper that changes system settings without root |
 | **Meridian Chat** | AI on the phone: your own models through llama.cpp in Termux, or a provider you choose; Tweaks, Auto-tweak, Model Lab and the Meridian Index |
 | **Meridian Gaming** | Live CPU and GPU clocks, temperatures and memory; clock profiles, a heat guard, and Smart gaming: the least power that still holds the game |
-| **Meridian Parallel** | Termux with a co-pilot: the Fixer, Code on request (programs written with their tests), Labs for the phone itself, files and plans |
+| **Meridian Parallel** | Termux with a co-pilot: the Fixer (Fix, Reproduce, Recipes), Code on request (programs written with their tests), Labs for the phone itself with an Android VM, files and plans |
 | **NullCloud** | Reads links, PDFs and text: summaries, steps and answers; Studio learns a topic, scrapes with robots.txt respected and writes from sources only |
 
-## New in 3.0.39
+## New in 4.0.0
 
-- **Tweaks, rebuilt around your models:** every model in its own window with its state and live log.
-- **Each model runs its own build and settings,** so changing one never touches another.
-- **Mixture-of-experts models,** fitted to real RAM, with the experts placed by Auto-tweak.
-- **Search by meaning as one system,** with its own models and an On/Off switch.
-- **Smoothness** in Core's Settings, and the **Knowledge tree** inside Core.
+- **Android VM lab:** Parallel checks whether your phone can run a virtual machine through Android's own Virtualization Framework and boots a small checked Linux with its console in the app. No root.
+- **The Fixer in three tabs:** Fix, Reproduce and Recipes on one page.
+- **Share to Meridian from any app,** and every answer shows its speed.
+- **Termux in one tap:** Core installs Termux and Termux:API for you and checks each file.
+- **Long work keeps going** in a notification with Stop when you leave the app.
+- **Core checks everything at start** and fixes what it can with one tap.
 
 Every release is in the [release notes](https://github.com/kukirin-ui/meridian-releases/releases) and on the website's [What's new](https://kukirin-ui.github.io/meridian-site/whatsnew.html).
 
