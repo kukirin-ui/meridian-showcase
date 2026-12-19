@@ -85,4 +85,4 @@ I design and build Meridian on a Galaxy S26, in Termux, with no PC: every build 
 [X / @termuxSolutions](https://x.com/termuxSolutions) · [XDA](https://xdaforums.com/m/termuxsolutions.13482532/) · [Website](https://kukirin-ui.github.io/meridian-site/)
 
 ---
-*Meridian Family © 2026 Alen Požun. Third-party notices ship with the apps.*
+*Meridian Family © 2026 Alen Požun. Free software under the GNU GPL v3 ([LICENSE](LICENSE)); source: [Meridian-Code](https://github.com/kukirin-ui/Meridian-Code). Third-party notices ship with the apps.*
